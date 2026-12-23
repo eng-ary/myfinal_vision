@@ -1,0 +1,60 @@
+pair_id,label,split
+A58,Removed,train
+A15,Removed,train
+A1,Added,train
+A9,Removed,train
+A13,Added,train
+A19,Removed,train
+A47,Removed,train
+A56,No Change,train
+A3,Added,train
+A48,Added,train
+A51,Removed,train
+A41,Removed,train
+A34,No Change,train
+A28,Removed,train
+A31,Added,train
+A20,Added,train
+A33,No Change,train
+A55,Removed,train
+A8,Removed,train
+A5,Added,train
+A44,Added,train
+A18,Removed,train
+A25,Removed,train
+A27,Removed,train
+A7,Removed,train
+A23,Added,train
+A49,Removed,train
+A39,No Change,train
+A52,Removed,train
+A14,Removed,train
+A10,Added,train
+A6,Removed,train
+A16,Added,train
+A32,Added,train
+A50,Added,train
+A21,Removed,train
+A35,Added,train
+A4,Added,train
+A57,Removed,train
+A2,Added,train
+A24,Added,train
+A30,Added,validation
+A29,Removed,validation
+A46,Added,validation
+A38,Added,validation
+A60,Added,validation
+A54,Removed,validation
+A22,Removed,validation
+A37,Removed,validation
+A42,No Change,validation
+A12,Added,test
+A36,Removed,test
+A59,Removed,test
+A17,Added,test
+A43,Added,test
+A45,Removed,test
+A53,Removed,test
+A11,Added,test
+A26,Removed,test

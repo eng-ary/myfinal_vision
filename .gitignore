@@ -1,0 +1,5 @@
+__pycache__/
+weights/*.pth
+toy_data/
+*.pth
+.ipynb_checkpoints/

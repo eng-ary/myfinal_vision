@@ -1,0 +1,60 @@
+pair_id,label,split,predicted_background_pixels,predicted_added_pixels,predicted_removed_pixels
+A1,Added,train,59922,5614,0
+A10,Added,train,57849,7687,0
+A11,Added,test,57382,5040,3114
+A12,Added,test,63843,0,1693
+A13,Added,train,50092,15444,0
+A14,Removed,train,47642,5974,11920
+A15,Removed,train,64168,1368,0
+A16,Added,train,52857,12679,0
+A17,Added,test,51566,13652,318
+A18,Removed,train,52833,127,12576
+A19,Removed,train,57484,21,8031
+A2,Added,train,59320,6216,0
+A20,Added,train,54552,10984,0
+A21,Removed,train,50481,0,15055
+A22,Removed,validation,59739,0,5797
+A23,Added,train,60828,4708,0
+A24,Added,train,53443,12093,0
+A25,Removed,train,54530,0,11006
+A26,Removed,test,59951,3793,1792
+A27,Removed,train,57846,756,6934
+A28,Removed,train,59211,113,6212
+A29,Removed,validation,30722,34268,546
+A3,Added,train,59130,6406,0
+A30,Added,validation,60938,814,3784
+A31,Added,train,61685,3851,0
+A32,Added,train,59324,6212,0
+A33,No Change,train,51751,12931,854
+A34,No Change,train,61856,3047,633
+A35,Added,train,60033,5503,0
+A36,Removed,test,58002,88,7446
+A37,Removed,validation,58506,4138,2892
+A38,Added,validation,62654,2859,23
+A39,No Change,train,65536,0,0
+A4,Added,train,62668,2868,0
+A41,Removed,train,43970,6516,15050
+A42,No Change,validation,58019,7517,0
+A43,Added,test,63144,626,1766
+A44,Added,train,58201,7335,0
+A45,Removed,test,62132,1658,1746
+A46,Added,validation,52273,3105,10158
+A47,Removed,train,65051,9,476
+A48,Added,train,57449,26,8061
+A49,Removed,train,62168,2759,609
+A5,Added,train,62166,3370,0
+A50,Added,train,48240,17296,0
+A51,Removed,train,51504,0,14032
+A52,Removed,train,60020,906,4610
+A53,Removed,test,64094,1365,77
+A54,Removed,validation,64592,335,609
+A55,Removed,train,52491,1278,11767
+A56,No Change,train,64311,296,929
+A57,Removed,train,48376,35,17125
+A58,Removed,train,60383,52,5101
+A59,Removed,test,61897,3122,517
+A6,Removed,train,55401,3771,6364
+A60,Added,validation,59290,6246,0
+A7,Removed,train,57458,0,8078
+A8,Removed,train,65536,0,0
+A9,Removed,train,56237,405,8894

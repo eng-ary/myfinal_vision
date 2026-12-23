@@ -1,0 +1,17 @@
+{
+  "note": "Copied from instance_metrics_diagnostic.json (9 test pairs). The checkpoint used was not recorded.",
+  "class_aware": {
+    "TP": 3,
+    "FP": 42,
+    "FN": 14,
+    "F1": 0.0968
+  },
+  "class_agnostic": {
+    "TP": 7,
+    "FP": 15,
+    "FN": 10,
+    "F1": 0.359
+  },
+  "iou_threshold": 0.5,
+  "min_area": 3
+}

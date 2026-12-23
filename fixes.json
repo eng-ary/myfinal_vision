@@ -1,0 +1,68 @@
+{
+  "pairs": 59,
+  "signed_raw": {
+    "added_iou": 0.5650272859264699,
+    "removed_iou": 0.514668748551423,
+    "change_miou": 0.5398480172389464,
+    "added_precision": 0.6372182750670493,
+    "added_recall": 0.8329827410168408,
+    "removed_precision": 0.6158415986104117,
+    "removed_recall": 0.7580333641761815,
+    "any_change_iou": 0.5417089621657182,
+    "direction_accuracy": 0.9930595002579019,
+    "ci_low": 0.4784365730245941,
+    "ci_high": 0.5960301482625583
+  },
+  "signed_min_area": {
+    "added_iou": 0.5699921683551019,
+    "removed_iou": 0.519422273839235,
+    "change_miou": 0.5447072210971684,
+    "added_precision": 0.6437457201552157,
+    "added_recall": 0.8326382994427427,
+    "removed_precision": 0.6244903112721979,
+    "removed_recall": 0.7553383580225842,
+    "any_change_iou": 0.5448676265675801,
+    "direction_accuracy": 0.9951804226802096,
+    "ci_low": 0.4835826307656304,
+    "ci_high": 0.6006150539993155
+  },
+  "min_area_per_fold": [
+    400,
+    400,
+    400,
+    400,
+    400
+  ],
+  "original_raw": {
+    "added_iou": 0.19890166743912824,
+    "removed_iou": 0.2869731295457765,
+    "change_miou": 0.24293739849245236,
+    "added_precision": 0.2614365658426011,
+    "added_recall": 0.4540108991155232,
+    "removed_precision": 0.3861168800441652,
+    "removed_recall": 0.527772038412821,
+    "any_change_iou": 0.553144906367161,
+    "direction_accuracy": 0.5527293528946107,
+    "ci_low": 0.16639366277270867,
+    "ci_high": 0.3284176900339465
+  },
+  "original_color_check": {
+    "added_iou": 0.40435114990125504,
+    "removed_iou": 0.4154493303761836,
+    "change_miou": 0.4099002401387193,
+    "added_precision": 0.45613366870283867,
+    "added_recall": 0.7807875410562055,
+    "removed_precision": 0.5054288605230386,
+    "removed_recall": 0.7000278483969206,
+    "any_change_iou": 0.553144906367161,
+    "direction_accuracy": 0.8170203914181541,
+    "ci_low": 0.3044548774516949,
+    "ci_high": 0.5241216459352542
+  },
+  "all_region_errors": {
+    "false alarm on background": 37,
+    "missed object": 37,
+    "right place, poor outline (IoU < 0.5)": 22,
+    "wrong direction": 3
+  }
+}
